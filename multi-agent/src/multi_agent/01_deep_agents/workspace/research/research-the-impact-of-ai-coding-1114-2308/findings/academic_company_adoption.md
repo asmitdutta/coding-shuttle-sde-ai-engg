@@ -1,0 +1,9 @@
+# Findings on Company Adoption of AI Coding Agents
+
+- Companies in India face challenges in adopting AI coding agents due to a lack of relevant skills among employees, which is a significant barrier to successful implementation. [Source](https://doi.org/10.24818/EA/2024/67/703)
+- The Indian government is actively promoting AI adoption through initiatives like the AWS Young Builders Challenge, which aims to enhance AI understanding among students and future professionals. [Source](https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/10/the-state-of-implementation-of-the-oecd-ai-principles-four-years-on_b9f13b5c/835641c9-en.pdf)
+- AI adoption in India is linked to improved productivity and business outcomes, with firms increasingly integrating AI technologies into their operations. [Source](https://documents1.worldbank.org/curated/en/099060425124082497/pdf/P507415-1c49df48-bdc0-4c55-883c-4afd82393c72.pdf)
+- The integration of AI in software development is evolving, with tools like GPT being explored for enhancing coding efficiency, although specific regional studies are limited. [Source](https://arxiv.org/html/2404.17794v1)
+- Global trends indicate a significant rise in AI-related hiring, which may reflect similar patterns in India, although specific data for India is less comprehensive. [Source](https://www.nature.com/articles/s41599-025-05984-5)
+
+**Limitations:** The findings are based on a limited number of sources, and while they provide insights into the adoption of AI coding agents in India, more comprehensive studies specific to the region may be needed for a complete understanding.
