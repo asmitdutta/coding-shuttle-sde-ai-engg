@@ -1,0 +1,98 @@
+[
+  {
+    "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot (Peng, Kalliamvakou, Cihon & Demirer, 2023)",
+    "url": "https://arxiv.org/abs/2302.06590",
+    "publisher": "arXiv (preprint 2302.06590); authors affiliated with GitHub/Microsoft",
+    "scope": "global"
+  },
+  {
+    "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (Becker, Rush, Barnes & Rein, 2025) - METR RCT",
+    "url": "https://arxiv.org/abs/2507.09089",
+    "publisher": "arXiv preprint 2507.09089 (METR, non-vendor non-profit research lab)",
+    "scope": "global"
+  },
+  {
+    "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers (Cui, Demirer, Jaffe, Musolff, Peng & Salz, 2025)",
+    "url": "https://doi.org/10.2139/ssrn.4945566",
+    "publisher": "SSRN working paper 4945566 (Microsoft/MIT/NBER-affiliated authors)",
+    "scope": "global"
+  },
+  {
+    "title": "Dear Diary: A randomized controlled trial of Generative AI coding tools in the workplace (2024)",
+    "url": "https://arxiv.org/abs/2410.18334",
+    "publisher": "arXiv preprint 2410.18334",
+    "scope": "global"
+  },
+  {
+    "title": "AI and Services-Led Growth: Evidence from Indian Job Adverts",
+    "url": "https://thedocs.worldbank.org/en/doc/79e00908bd79275e6c22be34483dd91b-0050022023/original/akai.pdf",
+    "publisher": "World Bank (policy research working paper)",
+    "scope": "region-specific"
+  },
+  {
+    "title": "Co-Worker, Coach, or Competitor: How AI Is Transforming the Future of Digitally Delivered Services (incl. Box CS3.7 on upskilling software developers for outsourcing)",
+    "url": "http://documents1.worldbank.org/curated/en/099112525160528750/txt/P505350-7fe90098-b82b-47a4-9f4f-7048c70ead40.txt",
+    "publisher": "World Bank institutional report",
+    "scope": "global"
+  },
+  {
+    "title": "World Development Report 2026 - Concept Note (AI value chains, offshoring to India)",
+    "url": "https://thedocs.worldbank.org/en/doc/1e4e52502104a331fb42cba0d4afa995-0050062026/original/WDR2026-Concept-Note.pdf",
+    "publisher": "World Bank institutional report (concept note, not a study)",
+    "scope": "global"
+  },
+  {
+    "title": "Developer Productivity with GenAI (review; summarises Paradis et al. 2025 Google RCT at ~21% and Tong 2025 METR at 19% slowdown)",
+    "url": "https://arxiv.org/html/2510.24265v1",
+    "publisher": "arXiv preprint (secondary/review)",
+    "scope": "global"
+  },
+  {
+    "title": "AI and jobs. A review of theory, estimates, and evidence (summarises Cui et al. 2025: 26% more completed tasks, 14% more code updates, 38% more compiles)",
+    "url": "https://arxiv.org/html/2509.15265v1",
+    "publisher": "arXiv preprint (secondary/review)",
+    "scope": "global"
+  },
+  {
+    "title": "The Rise of AI-Native Software Engineering: Implications for Practice, Education, and the Future Workforce (evidence table incl. METR RCT, ~40% vulnerable generated programs)",
+    "url": "https://arxiv.org/html/2606.12986v1",
+    "publisher": "arXiv preprint (secondary/review; 2026-dated identifier, date unverified)",
+    "scope": "global"
+  },
+  {
+    "title": "The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development (reports METR, DORA 2024, GitClear figures)",
+    "url": "https://arxiv.org/html/2605.01160v1",
+    "publisher": "arXiv preprint (secondary/review; 2026-dated identifier, date unverified)",
+    "scope": "global"
+  },
+  {
+    "title": "Pre-AI Baseline: Developer IDE Satisfaction and Tool Autonomy in 2022 (contrasts METR 19% slowdown with 26% multi-firm gains)",
+    "url": "https://arxiv.org/html/2603.06050v1",
+    "publisher": "arXiv preprint (secondary; 2026-dated identifier, date unverified)",
+    "scope": "global"
+  },
+  {
+    "title": "Section intro/review page discussing pooled 26.08% estimate vs METR 19% slowdown vs MIT/NBER production-hierarchy event study (100,000+ GitHub developers)",
+    "url": "https://arxiv.org/html/2609.04681v1",
+    "publisher": "arXiv preprint (secondary; 2026-dated identifier, date unverified)",
+    "scope": "global"
+  },
+  {
+    "title": "Randomized Controlled Trials for Security Copilot for IT Administrators (Microsoft vendor trial; cites Peng et al. 55.8%)",
+    "url": "https://arxiv.org/html/2411.01067v1",
+    "publisher": "arXiv preprint; Microsoft-affiliated (vendor-run)",
+    "scope": "global"
+  },
+  {
+    "title": "DevLicOps: A Framework for Mitigating Licensing Risks in AI-Generated Code (cites GitHub 2024 survey: 97% of developers at large firms in US, Brazil, Germany, India use AI coding assistants)",
+    "url": "https://arxiv.org/html/2508.16853v1",
+    "publisher": "arXiv preprint; practitioner-oriented",
+    "scope": "global"
+  },
+  {
+    "title": "The Real Cost of AI Code Shows Up 30 Days Later (commentary on METR RCT: 19% slower vs 24% expected speedup)",
+    "url": "https://cacm.acm.org/blogcacm/the-real-cost-of-ai-code-shows-up-30-days-later",
+    "publisher": "Communications of the ACM blog (editorial commentary, not peer-reviewed research)",
+    "scope": "global"
+  }
+]

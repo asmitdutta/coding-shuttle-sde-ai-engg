@@ -1,0 +1,127 @@
+[
+  {
+    "claim": "NASSCOM estimated the Indian tech industry would add 126,000 net new employees in FY2025E, taking the total workforce to 5.8 million, equal to 2.2% year-on-year headcount growth.",
+    "source_url": "https://www.nasscom.in/sites/default/files/media_pdf/Nasscom%20SR%20Press%20release.pdf",
+    "source_title": "The Tech Industry in India likely to reach milestone $300Bn Revenue in FY2026: Nasscom Annual Strategic Review 2025 (press release), NASSCOM"
+  },
+  {
+    "claim": "Industry revenue reached $282.6 billion in FY2025E, up 5.1% year-on-year, so revenue grew roughly twice as fast as the 2.2% headcount growth; NASSCOM itself did not attribute the gap to AI tooling.",
+    "source_url": "https://www.nasscom.in/sites/default/files/media_pdf/Nasscom%20SR%20Press%20release.pdf",
+    "source_title": "The Tech Industry in India likely to reach milestone $300Bn Revenue in FY2026: Nasscom Annual Strategic Review 2025 (press release), NASSCOM"
+  },
+  {
+    "claim": "NASSCOM president Rajesh Nambiar said agentic AI presents \"a clear tailwind in terms of revenue, but possibly a headwind in terms of headcount\".",
+    "source_url": "https://m.economictimes.com/tech/information-tech/indias-it-industry-to-hit-300-billion-revenue-mark-in-fy26-nasscom-report/articleshow/118531334.cms",
+    "source_title": "India's IT industry to hit $300-billion revenue mark in FY26: Nasscom report, The Economic Times"
+  },
+  {
+    "claim": "In NASSCOM's 2025 tech CEO survey, 77% of respondents anticipated higher business growth while only 45% expected increased hiring in FY2026; NASSCOM did not disclose the sample size.",
+    "source_url": "https://www.nasscom.in/sites/default/files/media_pdf/Nasscom%20SR%20Press%20release.pdf",
+    "source_title": "The Tech Industry in India likely to reach milestone $300Bn Revenue in FY2026: Nasscom Annual Strategic Review 2025 (press release), NASSCOM"
+  },
+  {
+    "claim": "NASSCOM reported that more than 90% of the top 20 Indian services companies are integrating AI, cloud, data and GenAI across business functions, but only 10-15% of enterprise GenAI proofs of concept transition to full-scale production; no methodology was given for either figure.",
+    "source_url": "https://www.nasscom.in/sites/default/files/media_pdf/Nasscom%20SR%20Press%20release.pdf",
+    "source_title": "The Tech Industry in India likely to reach milestone $300Bn Revenue in FY2026: Nasscom Annual Strategic Review 2025 (press release), NASSCOM"
+  },
+  {
+    "claim": "India had over 500 global capability centres (GCCs) with AI capabilities, compared with about 210 in 2023.",
+    "source_url": "https://m.economictimes.com/tech/information-tech/indias-it-industry-to-hit-300-billion-revenue-mark-in-fy26-nasscom-report/articleshow/118531334.cms",
+    "source_title": "India's IT industry to hit $300-billion revenue mark in FY26: Nasscom report, The Economic Times"
+  },
+  {
+    "claim": "NASSCOM chairperson Sindhu Gangadharan said the 126,000 net new employees added in FY2025 \"might be over-indexed on the GCC side\"; NASSCOM did not publish a services-versus-GCC split of the net additions.",
+    "source_url": "https://m.economictimes.com/tech/information-tech/indias-it-industry-to-hit-300-billion-revenue-mark-in-fy26-nasscom-report/articleshow/118531334.cms",
+    "source_title": "India's IT industry to hit $300-billion revenue mark in FY26: Nasscom report, The Economic Times"
+  },
+  {
+    "claim": "Naukri JobSpeak for April 2025 recorded overall white-collar hiring up 9% year-on-year (index 2,643 to 2,878), but IT/software services hiring up only 3%, against AI/ML hiring up 49% and GCC hiring up 10%.",
+    "source_url": "https://www.infoedge.in/pdfs/News_Events_pdfs/Naukri-Jobspeak-April-2025.pdf",
+    "source_title": "Naukri JobSpeak Report - April 2025, Naukri.com / Info Edge"
+  },
+  {
+    "claim": "Naukri JobSpeak's stated methodology tracks new job listings and recruiter searches on Naukri.com and explicitly excludes gig employment, hyperlocal hiring and campus placements, so it does not measure campus fresher intake, the main entry channel into Indian IT services.",
+    "source_url": "https://www.infoedge.in/pdfs/News_Events_pdfs/Naukri-Jobspeak-April-2025.pdf",
+    "source_title": "Naukri JobSpeak Report - April 2025, Naukri.com / Info Edge"
+  },
+  {
+    "claim": "Naukri JobSpeak April 2025 experience-band growth was +6% for 0-3 years, +6% for 4-7 years, +11% for 13-15 years and +17% for 16+ years, i.e. the most senior band grew fastest; the report's chart text layer was partially garbled, so the 8-12 year band could not be read reliably.",
+    "source_url": "https://www.infoedge.in/pdfs/News_Events_pdfs/Naukri-Jobspeak-April-2025.pdf",
+    "source_title": "Naukri JobSpeak Report - April 2025, Naukri.com / Info Edge"
+  },
+  {
+    "claim": "Indian tech industry headcount rose to 5.67 million in fiscal 2024 from 5.58 million a year earlier, about 90,000 net additions or roughly 1.6% growth, against revenue growth of about 4% in the same year - so the revenue-headcount decoupling predates widespread AI coding-agent deployment.",
+    "source_url": "https://finance.yahoo.com/news/indian-tech-sector-seen-growing-080602448.html",
+    "source_title": "Indian tech sector growth seen higher in FY25, to cross $300 billion in FY26, Nasscom says, Reuters (via Yahoo Finance)"
+  },
+  {
+    "claim": "In a controlled experiment with 95 developers implementing an HTTP server in JavaScript, developers given GitHub Copilot completed the task 55.8% faster (95% CI 21%-89%), with mean completion time of 71.17 minutes versus 160.89 minutes, p = 0.0017, and no statistically significant difference in task completion rate; the paper is a non-peer-reviewed preprint by GitHub/Microsoft-affiliated authors.",
+    "source_url": "https://arxiv.org/abs/2302.06590",
+    "source_title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot (Peng, Kalliamvakou, Cihon & Demirer, 2023), arXiv:2302.06590"
+  },
+  {
+    "claim": "Peng et al. (2023) found that developers with less programming experience, older programmers, and those who program more hours per day benefited the most from Copilot access.",
+    "source_url": "https://arxiv.org/abs/2302.06590",
+    "source_title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot (Peng, Kalliamvakou, Cihon & Demirer, 2023), arXiv:2302.06590"
+  },
+  {
+    "claim": "METR's randomised controlled trial with 16 experienced open-source developers across 246 tasks in mature repositories they had known for about five years found that early-2025 AI tools increased task completion time by 19%, even though the developers had forecast a 24% reduction and afterwards believed AI had cut their time by 20%.",
+    "source_url": "https://arxiv.org/abs/2507.09089",
+    "source_title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (Becker, Rush, Barnes & Rein, 2025), arXiv:2507.09089 (METR)"
+  },
+  {
+    "claim": "In the METR trial, expert forecasts also pointed the opposite way to the measured result: economists predicted a 39% reduction in completion time and machine-learning experts predicted 38% shorter.",
+    "source_url": "https://arxiv.org/abs/2507.09089",
+    "source_title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (Becker, Rush, Barnes & Rein, 2025), arXiv:2507.09089 (METR)"
+  },
+  {
+    "claim": "Three field experiments at Microsoft, Accenture and an anonymous Fortune 100 company covering 4,867 developers found a 26.08% increase in completed tasks (standard error 10.3%) with AI code completion, and less experienced developers had higher adoption rates and greater productivity gains; the trials were employer-run and the paper is an SSRN working paper, not peer-reviewed.",
+    "source_url": "https://doi.org/10.2139/ssrn.4945566",
+    "source_title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers (Cui, Demirer, Jaffe, Musolff, Peng & Salz, 2025), SSRN 4945566"
+  },
+  {
+    "claim": "A randomised controlled trial with 96 full-time Google engineers on a complex enterprise-grade coding task found AI assistance reduced time spent on the task by approximately 21%, as reported in a secondary review rather than the primary paper.",
+    "source_url": "https://arxiv.org/html/2510.24265v1",
+    "source_title": "Developer Productivity with GenAI, arXiv:2510.24265 (review, not peer-reviewed)"
+  },
+  {
+    "claim": "A workplace mixed-methods study (RCT plus three-week diary study) at a large multinational software company found that use of generative AI coding tools significantly increased perceived usefulness and enjoyment and that 84% of participants reported positive changes in daily work practices, while views on the trustworthiness of AI-generated code remained unchanged.",
+    "source_url": "https://arxiv.org/abs/2410.18334",
+    "source_title": "Dear Diary: A randomized controlled trial of Generative AI coding tools in the workplace (2024), arXiv:2410.18334"
+  },
+  {
+    "claim": "The World Bank estimates AI raises new code generation by 30-40% but increases rework by 15-25%, giving net software-engineering productivity gains of about 15% (figure band 15-20%), with low-complexity tasks gaining 35-40% and high-complexity tasks gaining 0-10%.",
+    "source_url": "http://documents1.worldbank.org/curated/en/099112525160528750/txt/P505350-7fe90098-b82b-47a4-9f4f-7048c70ead40.txt",
+    "source_title": "Co-Worker, Coach, or Competitor: How AI Is Transforming the Future of Digitally Delivered Services, World Bank"
+  },
+  {
+    "claim": "The World Bank argues AI \"disproportionately improves the performance of lower-skilled workers on tasks such as coding and customer service... making offshore teams even more competitive as productivity goes up and human labor costs remain low\", in a digitally delivered services market where global outsourcing revenue exceeds US$700 billion and Accenture, TCS, Infosys and Capgemini together had roughly US$135 billion of revenue and 2 million employees in 2024.",
+    "source_url": "http://documents1.worldbank.org/curated/en/099112525160528750/txt/P505350-7fe90098-b82b-47a4-9f4f-7048c70ead40.txt",
+    "source_title": "Co-Worker, Coach, or Competitor: How AI Is Transforming the Future of Digitally Delivered Services, World Bank"
+  },
+  {
+    "claim": "A World Bank analysis of Indian online job adverts found India's demand for AI skills took off around 2016, similar to or faster than advanced economies, and that AI-related role titles were dominated by \"Software Developer\", \"Data Analyst\", \"Technical Lead\" and \"Technical Architect\".",
+    "source_url": "https://thedocs.worldbank.org/en/doc/79e00908bd79275e6c22be34483dd91b-0050022023/original/akai.pdf",
+    "source_title": "AI and Services-Led Growth: Evidence from Indian Job Adverts, World Bank policy research working paper"
+  },
+  {
+    "claim": "The same World Bank job-adverts paper reports that a 1% higher growth rate in AI hiring at the establishment level is associated with a reduction in the growth rate of non-routine task intensity of 6-7 standard deviations - a magnitude the paper states as reported but which is implausibly large and should be treated sceptically.",
+    "source_url": "https://thedocs.worldbank.org/en/doc/79e00908bd79275e6c22be34483dd91b-0050022023/original/akai.pdf",
+    "source_title": "AI and Services-Led Growth: Evidence from Indian Job Adverts, World Bank policy research working paper"
+  },
+  {
+    "claim": "The World Bank's World Development Report 2026 concept note states that parts of the AI value chain can be produced offshore in countries with abundant lower-cost STEM workers such as India, raising labour demand there, while cautioning that \"the evidence so far is mixed\"; the document is an agenda note, not a study.",
+    "source_url": "https://thedocs.worldbank.org/en/doc/1e4e52502104a331fb42cba0d4afa995-0050062026/original/WDR2026-Concept-Note.pdf",
+    "source_title": "World Development Report 2026 - Concept Note, World Bank"
+  },
+  {
+    "claim": "A GitHub 2024 developer survey, as cited in a 2025 arXiv preprint, reported that 97% of developers working in large corporations in the US, Brazil, Germany and India use AI coding assistants at work; the figure is a vendor survey and self-reported.",
+    "source_url": "https://arxiv.org/html/2508.16853v1",
+    "source_title": "DevLicOps: A Framework for Mitigating Licensing Risks in AI-Generated Code, arXiv:2508.16853 (citing the GitHub 2024 developer survey)"
+  },
+  {
+    "claim": "A non-vendor review of the literature concludes that \"the evidence of GenAI's impact on productivity remains mixed\", juxtaposing a 55.8% speed-up in the Copilot experiment, roughly 21% in the Google trial, a 19% slowdown in the METR trial, and null results on time or success in other controlled studies.",
+    "source_url": "https://arxiv.org/html/2510.24265v1",
+    "source_title": "Developer Productivity with GenAI, arXiv:2510.24265 (review, not peer-reviewed)"
+  }
+]
