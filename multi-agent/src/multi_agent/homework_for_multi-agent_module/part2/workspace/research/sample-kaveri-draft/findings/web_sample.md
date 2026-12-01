@@ -1,0 +1,4 @@
+- In a European pilot (global, not India), electric reefer trucks cost up to 35% less per kilometre than diesel over 5 years. Source: https://example.org/eu-reefer-pilot
+- A 2025 Indian survey found 6 t electric reefer trucks priced between ₹38 lakh and ₹52 lakh, roughly 1.8x a comparable diesel reefer. Source: https://example.org/india-ev-truck-prices
+- At 40 °C ambient with the refrigeration unit running, usable range fell by 15% to 25% versus the rated range. Source: https://example.org/battery-heat-reefer
+- No source in this run covers public charging availability or depot charging costs.
