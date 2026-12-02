@@ -2262,6 +2262,7 @@ $$('.flow').forEach(f=>{
 
 /* ---------- node and edge diagrams ---------- */
 $$('.dg').forEach(d=>{
+  if(d.querySelector(':scope>svg'))return; /* already rendered (saved snapshot) */
   const svg=sv('svg',{role:'img','aria-label':d.dataset.alt||'Diagram'}),id='m'+Math.random().toString(36).slice(2,7),N={};
   const mk=sv('marker',{id,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:9,markerHeight:9,orient:'auto',markerUnits:'userSpaceOnUse'},sv('defs',{},svg));
   sv('path',{d:'M0 1L10 5L0 9z',fill:'#1c3a2b'},mk);
@@ -2307,6 +2308,7 @@ $$('.dg').forEach(d=>{
      <span data-fs="par: label"></span> ... <span data-fe></span>   frame
 */
 $$('.seq').forEach(d=>{
+  if(d.querySelector(':scope>svg'))return; /* already rendered (saved snapshot) */
   const actors=(d.dataset.actors||'').split('|').map(s=>{const [n,k]=s.split('~');return{n,k:k||''}});
   const items=$$('span',d).map(e=>({...e.dataset}));
   const tw=t=>t.length*7.4;

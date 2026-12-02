@@ -1435,6 +1435,7 @@ $$('.chunkviz').forEach(el=>{
 /* diagrams: nodes [data-n], edges [data-e], groups [data-g] inside .dg */
 const NS='http://www.w3.org/2000/svg',sv=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
 $$('.dg').forEach(d=>{
+  if(d.querySelector(':scope>svg'))return; /* already rendered (saved snapshot) */
   const svg=sv('svg',{role:'img','aria-label':d.dataset.alt||'Diagram'}),id='m'+Math.random().toString(36).slice(2,7),N={};
   const mk=sv('marker',{id,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:9,markerHeight:9,orient:'auto',markerUnits:'userSpaceOnUse'},sv('defs',{},svg));
   sv('path',{d:'M0 1L10 5L0 9z',fill:'#1c3a2b'},mk);
