@@ -1,0 +1,38 @@
+[
+  {
+    "title": "LLM Inference Serving: Architecture, Routing & Auto-Scaling",
+    "url": "https://mbrenndoerfer.com/writing/llm-inference-serving-architecture-scaling-optimization",
+    "publisher": "mbrenndoerfer.com (technical article series)",
+    "scope": "global"
+  },
+  {
+    "title": "Model Deployment Pipelines: The Backbone of Reliable MLOps",
+    "url": "https://mlflow.org/articles/role-of-model-deployment-pipelines",
+    "publisher": "MLflow (vendor documentation/blog)",
+    "scope": "global"
+  },
+  {
+    "title": "RAG Architecture Guide for Production",
+    "url": "https://technovids.com/production-rag-system-architecture-guide",
+    "publisher": "Technovids (technical article)",
+    "scope": "global"
+  },
+  {
+    "title": "Vector Databases & RAG: Infrastructure-First Architecture for Production Retrieval",
+    "url": "https://www.rack2cloud.com/vector-database-rag-strategy-guide",
+    "publisher": "Rack2Cloud (technical article)",
+    "scope": "global"
+  },
+  {
+    "title": "Shadow Deployment for ML Models: Strategy, Patterns and Risks",
+    "url": "https://atlan.com/know/shadow-deployment-for-ml-models",
+    "publisher": "Atlan (vendor blog)",
+    "scope": "global"
+  },
+  {
+    "title": "MLOps Deployment Strategies",
+    "url": "https://www.amirhessam.com/two-cents/mlops-deployment-strategies.html",
+    "publisher": "Amir Hessam (practitioner blog)",
+    "scope": "global"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Why Does the LLM Stop Computing: An Empirical Study of User-Reported Failures in Open-Source LLMs",
+    "url": "https://arxiv.org/html/2601.13655v1",
+    "publisher": "arXiv (preprint, non-vendor empirical study)",
+    "scope": "global"
+  },
+  {
+    "title": "Seven Failure Points When Engineering a Retrieval Augmented Generation System (CAIN 2024)",
+    "url": "https://arxiv.org/abs/2401.05856",
+    "publisher": "arXiv / ACM CAIN 2024 (Barnett et al., Deakin/Monash)",
+    "scope": "global"
+  },
+  {
+    "title": "A survey on concept drift adaptation (Gama et al., ACM Computing Surveys)",
+    "url": "https://dl.acm.org/doi/10.1145/2523813",
+    "publisher": "ACM Computing Surveys",
+    "scope": "global"
+  },
+  {
+    "title": "What Is Data Drift in Machine Learning (Chalk)",
+    "url": "https://chalk.ai/blog/data-drift",
+    "publisher": "Chalk (vendor blog - secondary support only)",
+    "scope": "global"
+  },
+  {
+    "title": "Model Degradation: Why ML Models Fail Over Time (Swept AI)",
+    "url": "https://www.swept.ai/model-degradation",
+    "publisher": "Swept AI (vendor blog - secondary support only)",
+    "scope": "global"
+  },
+  {
+    "title": "Machine learning model monitoring: Best practices (Datadog)",
+    "url": "https://www.datadoghq.com/blog/ml-model-monitoring-in-production-best-practices",
+    "publisher": "Datadog (vendor blog - secondary support only)",
+    "scope": "global"
+  }
+]

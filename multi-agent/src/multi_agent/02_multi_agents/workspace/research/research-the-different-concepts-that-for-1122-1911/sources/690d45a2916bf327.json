@@ -1,0 +1,21 @@
+[
+  {"title": "Hidden Technical Debt in Machine Learning Systems", "url": "https://papers.neurips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf", "publisher": "NeurIPS (Sculley et al., Google)", "scope": "global"},
+  {"title": "The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction", "url": "https://arxiv.org/abs/1706.04599", "publisher": "IEEE Big Data / arXiv (Breck et al., Google)", "scope": "global"},
+  {"title": "How mature is requirements engineering for AI-based systems? A systematic mapping study on practices, challenges, and future research directions", "url": "https://link.springer.com/article/10.1007/s00766-024-00432-3", "publisher": "Requirements Engineering (Springer)", "scope": "global"},
+  {"title": "Requirements Engineering for Machine Learning: A Systematic Mapping Study", "url": "https://ieeexplore.ieee.org/document/9582561", "publisher": "IEEE", "scope": "global"},
+  {"title": "Requirements Engineering for Machine Learning: Perspectives from Data Scientists", "url": "https://arxiv.org/abs/1908.04674", "publisher": "IEEE RE Workshop / arXiv (Vogelsang & Borg)", "scope": "global"},
+  {"title": "Non-Functional Requirements for Machine Learning Systems (PhD thesis compilation of interview and survey studies)", "url": "https://research.chalmers.se/publication/549590/file/549590_Fulltext.pdf", "publisher": "Chalmers University of Technology", "scope": "global"},
+  {"title": "Taxonomy of Machine Learning Safety: A Survey and Primer", "url": "https://arxiv.org/abs/2106.04823", "publisher": "ACM Computing Surveys / arXiv (Rashid et al.)", "scope": "global"},
+  {"title": "Machine Learning Testing: Survey, Landscapes and Horizons", "url": "https://arxiv.org/abs/1906.10742", "publisher": "IEEE Transactions on Software Engineering / arXiv (Zhang et al.)", "scope": "global"},
+  {"title": "Challenges in Deploying Machine Learning: a Survey of Case Studies", "url": "https://arxiv.org/abs/2205.02302", "publisher": "ACM Computing Surveys / arXiv (Paleyes, Urma, Lawrence)", "scope": "global"},
+  {"title": "Enabling Machine Learning in software architecture frameworks (IEEE/ACM CAIN 2023)", "url": "https://centaur.reading.ac.uk/112595", "publisher": "IEEE/ACM CAIN (Moin et al.)", "scope": "global"},
+  {"title": "Towards a Reference Architecture for Machine Learning Operations", "url": "https://www.mdpi.com/2073-431x/15/4/218", "publisher": "Computers (MDPI)", "scope": "global"},
+  {"title": "Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing", "url": "https://arxiv.org/abs/2001.00973", "publisher": "ACM FAccT / arXiv (Raji et al.)", "scope": "global"},
+  {"title": "Model Cards for Model Reporting", "url": "https://arxiv.org/abs/1810.03993", "publisher": "ACM FAT* / arXiv (Mitchell et al.)", "scope": "global"},
+  {"title": "Datasheets for Datasets", "url": "https://arxiv.org/abs/1803.09010", "publisher": "Communications of the ACM / arXiv (Gebru et al.)", "scope": "global"},
+  {"title": "NIST AI Risk Management Framework (AI RMF 1.0, NIST AI 100-1)", "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf", "publisher": "National Institute of Standards and Technology", "scope": "region-specific"},
+  {"title": "ISO/IEC 42001:2023 Information technology — Artificial intelligence — Management system", "url": "https://www.iso.org/standard/81230.html", "publisher": "ISO/IEC", "scope": "global"},
+  {"title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj", "publisher": "Official Journal of the European Union", "scope": "region-specific"},
+  {"title": "Machine Learning Design Patterns (Lakshmanan, Robinson, Munn)", "url": "https://www.oreilly.com/library/view/machine-learning-design/9781098115777/", "publisher": "O'Reilly Media (textbook)", "scope": "global"},
+  {"title": "Designing Machine Learning Systems (Chip Huyen)", "url": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/", "publisher": "O'Reilly Media (textbook)", "scope": "global"}
+]
