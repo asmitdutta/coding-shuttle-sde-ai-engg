@@ -46,8 +46,8 @@ uv sync                      # deepagents, langchain, langchain-openai, langgrap
 Create `.env` (the notebooks find it by walking up from the notebook's folder):
 
 ```
-OPENROUTER_API_KEY=...       # required
-OPENROUTER_MODEL=openai/gpt-4o-mini   # optional
+GROQ_API_KEY=...             # required
+GROQ_MODEL=openai/gpt-oss-120b   # optional
 TAVILY_API_KEY=...           # required
 LANGFUSE_PUBLIC_KEY=...      # recommended (tracing); without it the notebooks run untraced
 LANGFUSE_SECRET_KEY=...

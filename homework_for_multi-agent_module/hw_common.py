@@ -33,14 +33,14 @@ def require_keys(*names: str) -> None:
 
 
 def make_model() -> ChatOpenAI:
-    """One OpenRouter chat model for the whole homework. Change OPENROUTER_MODEL in .env to try another."""
-    require_keys("OPENROUTER_API_KEY")
+    """One Groq chat model for the whole homework. Change GROQ_MODEL in .env to try another."""
+    require_keys("GROQ_API_KEY")
     return ChatOpenAI(
-        model=os.environ.get("OPENROUTER_MODEL", "openai/gpt-4o-mini"),
-        base_url="https://openrouter.ai/api/v1",
-        api_key=os.environ["OPENROUTER_API_KEY"],
+        model=os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b"),
+        base_url="https://api.groq.com/openai/v1",
+        api_key=os.environ["GROQ_API_KEY"],
         temperature=0,
-        # OpenRouter names have no built-in profile; without one Deep Agents assumes a 170k-token window.
+        # Groq names have no built-in profile; without one Deep Agents assumes a 170k-token window.
         profile={"max_input_tokens": 128000},
     )
 

@@ -32,4 +32,4 @@ Topics from Notebook 6 that are **not** in this homework (they are covered later
 
 ## Setup
 
-Same `.env` as the other notebooks (`DATABASE_URL`, `OPENROUTER_API_KEY`, `OPENROUTER_MODEL`, the three `LANGFUSE_*` values). Open the notebook from this folder so the relative `staynest_*.sql` and `data/` paths work. The notebooks create and reload the tables themselves. Homework 4 makes a few hundred real Jev and chat-model calls (a few cents) and needs an LLM connection in the Langfuse dashboard for Task 5.
+Same `.env` as the other notebooks (`DATABASE_URL`, `GROQ_API_KEY`, `GROQ_MODEL`, `OPENROUTER_API_KEY` (still used for the Jev endpoint), the three `LANGFUSE_*` values). Open the notebook from this folder so the relative `staynest_*.sql` and `data/` paths work. The notebooks create and reload the tables themselves. Homework 4 makes a few hundred real Jev and chat-model calls (a few cents) and needs an LLM connection in the Langfuse dashboard for Task 5.

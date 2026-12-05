@@ -11,16 +11,16 @@ load_dotenv()
 class ChatService:
 
     def __init__(self):
-        api_key = os.environ["OPENROUTER_API_KEY"]
+        api_key = os.environ["GROQ_API_KEY"]
 
         self.client = AsyncOpenAI(
             api_key=api_key,
-            base_url="https://openrouter.ai/api/v1",
+            base_url="https://api.groq.com/openai/v1",
         )
 
     async def stream(self, question: str):
         stream = await self.client.chat.completions.create(
-            model="deepseek/deepseek-v4.1-flash",
+            model=os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b"),
             messages=[
                 {
                     "role": "user",
@@ -32,6 +32,8 @@ class ChatService:
                 "include_usage": True,
             },
         )
+
+        usage = None
 
         async for chunk in stream:
 
@@ -45,16 +47,19 @@ class ChatService:
                         "content": delta.content,
                     }
 
-            # Usage information arrives in the final chunk
+            # Usage arrives near the end (Groq can repeat it), so keep the latest and yield once
             if chunk.usage:
-                yield {
-                    "type": "usage",
-                    "usage": {
-                        "prompt_tokens": chunk.usage.prompt_tokens,
-                        "completion_tokens": chunk.usage.completion_tokens,
-                        "total_tokens": chunk.usage.total_tokens,
-                    },
-                }
+                usage = chunk.usage
+
+        if usage:
+            yield {
+                "type": "usage",
+                "usage": {
+                    "prompt_tokens": usage.prompt_tokens,
+                    "completion_tokens": usage.completion_tokens,
+                    "total_tokens": usage.total_tokens,
+                },
+            }
 
 
 async def main():

@@ -9,16 +9,16 @@ load_dotenv()
 class ChatService:
 
     def __init__(self):
-        api_key = os.environ["OPENROUTER_API_KEY"]
+        api_key = os.environ["GROQ_API_KEY"]
 
         self.client = AsyncOpenAI(
             api_key=api_key,
-            base_url="https://openrouter.ai/api/v1"
+            base_url="https://api.groq.com/openai/v1"
         )
 
     async def ask(self, question: str) -> str:
         response = await self.client.chat.completions.create(
-            model="deepseek/deepseek-v4.1-flash",
+            model=os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b"),
             messages=[
                 {
                     "role": "user",
